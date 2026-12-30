@@ -1,3 +1,8 @@
+<!-- Banner -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=00A6FF&background=0C0C0C00&center=true&vCenter=true&width=850&lines=Windows+Developer+%7C+C%23+%7C+.NET;Windows+Internals+%7C+Win32+API;System+Programming+%7C+Operating+Systems;Exploring+Cybersecurity+%26+Endpoint+Security;Debugging+%7C+Problem+Solving+%7C+1000%2B+DSA" alt="Typing SVG" />
+</p> 
+
 # 👋 Hello, I'm Rahul Kamble!
 
 > "Think beyond the time and turn your ideas into reality." 🚀
