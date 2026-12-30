@@ -32,7 +32,7 @@ I believe in blending creativity with precision, and curiosity with execution. W
 
 ### Programming Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,c,java,js,python" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,java,js,c#" alt="Programming Languages" />
 </p>
 
 ### Frontend Development
